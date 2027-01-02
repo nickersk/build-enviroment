@@ -281,7 +281,7 @@ $(CURDIR)/site.conf:
 	@echo '# The noexec keeps "bitbake -c cleanall" from wiping the shared cache.' >> $@
 	@echo '#INHERIT += "ccache"' >> $@
 	@echo '#CCACHE_DIR = "$(CCACHE_DIR)"' >> $@
-	@echo '#do_cleanccache[noexec] = "1"' >> $@
+	@echo '#do_cleanccache[noexec] = True' >> $@
 	@echo '#export CCACHE_CONFIGPATH = "$(CCACHE_CONF)"' >> $@
 	@echo '#ASSUME_PROVIDED += "ccache-native"' >> $@
 	@echo '#HOSTTOOLS += "ccache"' >> $@
